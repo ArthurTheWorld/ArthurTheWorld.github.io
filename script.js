@@ -92,7 +92,7 @@ function mostrarProjetos(filtro, verTudo = false, animarDe = null) {
   const botaoTodos = $("verTodos");
   if (botaoTodos) {
     botaoTodos.hidden = !resumir;
-    botaoTodos.textContent = window.IDIOMA === "en" ? `View all ${lista.length} projects` : `Ver todos os ${lista.length} projetos`;
+    botaoTodos.textContent = tr("Ver todos os {n} projetos").replace("{n}", lista.length);
   }
   $("projetosGrid").innerHTML = (resumir ? lista.slice(0, LIMITE_PROJETOS) : lista)
     .map((p, i) => {
