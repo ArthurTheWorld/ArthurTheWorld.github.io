@@ -107,7 +107,11 @@ function mostrarProjetos(filtro, verTudo = false, animarDe = null) {
           <span class="tag">${temaVidro && !p.imagem ? `<i class="bi ${icone}"></i>` : ""}${esc(p.categoria)}</span>
           <h4>${esc(p.titulo)}</h4>
           ${temaVidro && p.destaque ? `<p class="destaque-proj">${esc(p.destaque)}</p>` : ""}
-          <p>${esc(p.descricao)}</p>
+          ${p.objetivo ? `<dl class="entrega">
+            <div><dt>${tr("Objetivo")}</dt><dd>${esc(p.objetivo)}</dd></div>
+            <div><dt>${tr("O que fiz")}</dt><dd>${esc(p.fiz)}</dd></div>
+            <div><dt>${tr("Resultado")}</dt><dd>${esc(p.resultado)}</dd></div>
+          </dl>` : `<p>${esc(p.descricao)}</p>`}
           <div class="proj-rodape">
             ${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">${tr("Ver projeto")} <i class="bi bi-arrow-right"></i></a>` : ""}
             ${temaVidro && p.ferramentas ? `<span class="proj-logos">${p.ferramentas.map((f) => logo(f)).join("")}</span>` : ""}
