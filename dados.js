@@ -9,10 +9,10 @@ const DADOS = {
   foto: "",                       // ex.: "img/foto.jpg" (deixe vazio para usar as iniciais)
   titulo: "Engenheiro de Dados",
   frasesDigitadas: ["Engenheiro de Dados", "Analytics Engineer", "construtor de pipelines"],
-  fato: "Engenharia de dados: 3+ anos com Databricks, dbt e Spark", // linha fixa no topo da página
+  fato: "5+ anos de experiência com dados, 3+ com Databricks, dbt e Spark", // linha fixa no topo da página
 
   resumo:
-    "Engenheiro de Dados com 3 anos de experiência em Databricks, dbt, Spark e Airflow, " +
+    "Engenheiro de Dados com mais de 5 anos de experiência com dados: 2,5 de estudo e pesquisa independente e mais de 3 em engenharia de dados, com Databricks, dbt, Spark e Airflow, " +
     "atuando do dado bruto ao dashboard. Trabalho com Data Warehousing, Lakehouse e " +
     "Arquitetura Medallion em AWS, GCP e Azure, priorizando performance, qualidade e governança.",
   destaque:
@@ -37,7 +37,7 @@ const DADOS = {
   },
 
   numeros: [
-    { valor: 3, sufixo: "+", rotulo: "Anos em engenharia de dados" },
+    { valor: 5, sufixo: "+", rotulo: "Anos de experiência com dados" },
     { valor: 60, sufixo: "%", rotulo: "Menos tempo para gerar relatórios" },
     { valor: 20, sufixo: "+", rotulo: "Modelos dbt em produção" },
     { valor: 4, sufixo: " mil", rotulo: "Pedidos/dia processados" },

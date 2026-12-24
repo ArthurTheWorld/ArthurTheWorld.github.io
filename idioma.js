@@ -163,9 +163,9 @@
     en: {
       titulo: "Data Engineer",
       frasesDigitadas: ["Data Engineer", "Analytics Engineer", "pipeline builder"],
-      fato: "Data engineering: 3+ years with Databricks, dbt and Spark",
+      fato: "5+ years of experience with data, 3+ with Databricks, dbt and Spark",
       resumo:
-        "Data Engineer with 3 years of experience in Databricks, dbt, Spark and Airflow, " +
+        "Data Engineer with over 5 years of experience with data: 2.5 of independent study and research and over 3 in data engineering, with Databricks, dbt, Spark and Airflow, " +
         "working from raw data all the way to the dashboard. I build Data Warehouses, Lakehouses and " +
         "Medallion Architectures on AWS, GCP and Azure, with a focus on performance, quality and governance.",
       destaque:
@@ -181,7 +181,7 @@
         { rotulo: "Focus", valor: "Data Engineering, Lakehouse & Cloud" },
       ],
       numeros: [
-        { valor: 3, sufixo: "+", rotulo: "Years in data engineering" },
+        { valor: 5, sufixo: "+", rotulo: "Years of experience with data" },
         { valor: 60, sufixo: "%", rotulo: "Less time to generate reports" },
         { valor: 20, sufixo: "+", rotulo: "dbt models in production" },
         { valor: 4, sufixo: "k", rotulo: "Orders/day processed" },
@@ -271,9 +271,9 @@
     es: {
       titulo: "Ingeniero de Datos",
       frasesDigitadas: ["Ingeniero de Datos", "Analytics Engineer", "constructor de pipelines"],
-      fato: "Ingeniería de datos: 3+ años con Databricks, dbt y Spark",
+      fato: "5+ años de experiencia con datos, 3+ con Databricks, dbt y Spark",
       resumo:
-        "Ingeniero de Datos con 3 años de experiencia en Databricks, dbt, Spark y Airflow, " +
+        "Ingeniero de Datos con más de 5 años de experiencia con datos: 2,5 de estudio e investigación independiente y más de 3 en ingeniería de datos, con Databricks, dbt, Spark y Airflow, " +
         "trabajando desde el dato crudo hasta el dashboard. Construyo Data Warehouses, Lakehouses y " +
         "Arquitecturas Medallion en AWS, GCP y Azure, priorizando rendimiento, calidad y gobernanza.",
       destaque:
@@ -289,7 +289,7 @@
         { rotulo: "Enfoque", valor: "Ingeniería de Datos, Lakehouse & Cloud" },
       ],
       numeros: [
-        { valor: 3, sufixo: "+", rotulo: "Años en ingeniería de datos" },
+        { valor: 5, sufixo: "+", rotulo: "Años de experiencia con datos" },
         { valor: 60, sufixo: "%", rotulo: "Menos tiempo para generar reportes" },
         { valor: 20, sufixo: "+", rotulo: "Modelos dbt en producción" },
         { valor: 4, sufixo: " mil", rotulo: "Pedidos/día procesados" },
